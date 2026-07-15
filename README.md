@@ -40,7 +40,7 @@ I'm passionate about building software that solves real-world problems. I enjoy 
 
 ## 🚀 Featured Projects
 
-### 📅 Daily Study Planner *(Currently Building)*
+### 📅 Daily Study Planner: PrepPilot Ai *(Currently Building)*
 
 A full-stack web application that generates personalized daily study plans and tracks learning progress. The goal is to help students stay consistent with their studies through structured planning and progress monitoring.
 
