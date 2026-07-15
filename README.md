@@ -82,13 +82,6 @@ A blogging platform built with PHP and MySQL that allows users to create, edit, 
 
 ---
 
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=BandaVandhana\&show_icons=true\&theme=github_dark\&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BandaVandhana\&layout=compact\&theme=github_dark\&hide_border=true)
-
----
 
 ## 📫 Connect with Me
 
