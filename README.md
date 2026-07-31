@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Vandhana
+# Hi there! I'm Vandhana
 
 🎓 **B.Tech Computer Science Student** at Amrita Vishwa Vidyapeetham, Bengaluru
 
@@ -10,24 +10,10 @@ I'm passionate about building software that solves real-world problems. I enjoy 
 
 * Java
 * Python
-* JavaScript
-
-**Frontend**
-
-* React
-* HTML
-* CSS
-
-**Backend**
-
-* Node.js
-* Flask
-* PHP
 
 **Database**
 
-* MySQL
-* MongoDB
+* SQL
 
 **Tools**
 
