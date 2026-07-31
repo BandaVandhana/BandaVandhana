@@ -4,24 +4,6 @@
 
 I'm passionate about building software that solves real-world problems. I enjoy full-stack development, exploring AI/ML, and continuously learning new technologies by working on hands-on projects.
 
-## 💻 Tech Stack
-
-**Languages**
-
-* Java
-* Python
-
-**Database**
-
-* SQL
-
-**Tools**
-
-* Git
-* GitHub
-* VS Code
-* Postman
-
 ---
 
 ## 🚀 Featured Projects
