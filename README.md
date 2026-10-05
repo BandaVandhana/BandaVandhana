@@ -4,43 +4,44 @@
 
 I'm a B.Tech Computer Science student at Amrita Vishwa Vidyapeetham, Bengaluru.
 
-I'm interested in building software that solves real-world problems. I enjoy working on full-stack applications, exploring AI/ML, and learning new technologies through hands-on projects.
+I enjoy building practical software and learning by working on projects. I'm particularly interested in full-stack development, backend development, and AI/ML, and I'm currently exploring system design as well.
 
-## Projects
+I like working on projects where I can learn something new, solve a real-world problem, and improve my understanding along the way.
 
-### Daily Study Planner — PrepPilot AI
+Projects
+💉 VacciFind — Intelligent Vaccination Tracking System
 
-Currently building a full-stack web application that creates personalized daily study plans and tracks learning progress.
+A web-based system that helps users find suitable hospitals and vaccination options based on vaccine availability and other requirements. The project also focuses on efficient search, hospital ranking, and handling large-scale vaccination data.
 
-**Tech:** React, Node.js, JavaScript, Database
+Tech: Python, Flask, Pandas, NumPy, Scikit-learn, XGBoost, OpenPyXL
 
-### Alzheimer's Disease Prediction
+🧠 Alzheimer's Disease Prediction
 
-A machine learning application that predicts Alzheimer's disease risk using patient data and presents the results through a web interface.
+A machine learning application that predicts Alzheimer's disease risk from patient data and presents the prediction through a web interface.
 
-**Tech:** Python, Flask, Machine Learning
+Tech: Python, Flask, Machine Learning
 
-### Blog Management System
+✍️ Blog Management System
 
-A blogging platform that allows users to create, edit, and manage blog posts using PHP and MySQL.
+A blogging platform where users can create, edit, and manage their blog posts.
 
-**Tech:** PHP, MySQL, HTML, CSS
+Tech: PHP, MySQL, HTML, CSS
 
-## Currently Learning
+Currently Learning
+Full-Stack Development
+Backend Development
+Machine Learning
+System Design
+Data Structures & Algorithms
+Interests
+Full-Stack Development
+Artificial Intelligence & Machine Learning
+Open Source
+Building practical software
+Learning new technologies
+Connect With Me
 
-- Full Stack Development
-- Backend Development
-- Machine Learning
-- System Design
+🔗 LinkedIn: linkedin.com/in/banda-vandhana
 
-## Interests
+📧 Email: bandavandhana26@gmail.com
 
-- Full Stack Development
-- Artificial Intelligence & Machine Learning
-- Open Source
-- Building practical software
-
-## Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/banda-vandhana/
-- Email: bandavandhana26@gmail.com
