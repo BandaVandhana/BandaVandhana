@@ -8,7 +8,6 @@ I enjoy building practical software and learning by working on projects. I'm par
 
 I like working on projects where I can learn something new, solve a real-world problem, and improve my understanding along the way.
 
-🚀 Projects
 💉 VacciFind — Intelligent Vaccination Tracking System
 
 A web-based system that helps users find suitable hospitals and vaccination options based on vaccine availability and other requirements. The project also focuses on efficient search, hospital ranking, and handling large-scale vaccination data.
